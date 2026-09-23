@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ad20666fc4e7531fa0f35881",
+  "owner": "phynwd",
+  "repo": "page-1c1293cb3388e1a0058f4aba",
+  "title": "快狗",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c1293cb3388e1a0058f4aba",
+      "a": "快狗",
+      "b": "机场官网线路发布页",
+      "entity": "快狗",
+      "brand": "快狗",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5340cd1af20e6213de4ab950b07ef2e0acc1548488060a1c76ef36c4ec976e0c",
+      "content": {
+        "primary_entity": "快狗",
+        "keyword1": "快狗",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按操作系统选择对应客户端，桌面端和移动端分别下载配置，具体兼容情况以客户端文档为准。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据日常设备数量和流量需求选定套餐后，依照客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始加速",
+          "AI_DESCRIPTION": "，快狗提供三档订阅方案，基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并含 IPLC 专线游戏加速优化，团队版每月 1000GB 支持 20 台设备与专属客户经理服务。按年付基础版仅 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，可按设备数量和流量需求选择。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备，团队版每月 1000GB 支持 20 台设备，按需选择即可。",
+          "AI_FAQ_ANSWER_2": "可以，快狗支持按年付方案，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比月付更划算。",
+          "AI_FAQ_ANSWER_3": "在客户端内导入订阅链接即可，桌面端和移动端分别安装对应客户端，导入后更新节点列表完成配置。",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线游戏加速优化，适合对延迟敏感的实时对战和语音场景，团队版则提供 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由和专属客户经理服务，适合 20 台设备以内的小型团队统一配置与集中管理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐支持的设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "快狗套餐可以按年付费吗？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版在游戏加速上有什么区别？",
+          "AI_FAQ_QUESTION_5": "团队版适合什么样的使用场景？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度，快速定位适合自己的快狗方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 满足个人日常浏览，旗舰版 300GB 适合多设备流媒体，团队版 1000GB 面向小团队集中使用。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按照家中或团队实际同时在线设备数挑选。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，按长期需求决定订阅周期。",
+          "AI_FEATURE_TITLE_1": "按流量档位选",
+          "AI_FEATURE_TITLE_2": "按设备数量选",
+          "AI_FEATURE_TITLE_3": "按订阅周期选",
+          "AI_GUIDE_INTRO": "先确定设备数量和流量档位，再核对适配要求，最后按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "快狗提供基础版、旗舰版和团队版三档加速订阅，覆盖个人流媒体、游戏加速和小团队多设备场景，可按流量和设备数量灵活选择。",
+          "AI_HERO_SUBTITLE": "三档订阅覆盖多设备加速需求",
+          "AI_HIGHLIGHT_1": "每月 100GB 至 1000GB 流量可选",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付套餐价格更划算",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850，按流量和设备数量对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数量，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统版本与客户端适配要求，桌面端和移动端分别准备对应客户端。",
+          "AI_STEP_TEXT_3": "打开客户端按文档导入订阅链接，更新节点列表后即可连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "快狗加速订阅配置指南"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "awwyv.cn",
+    "host": "awwyv.cn"
+  },
+  "file_hashes": {
+    "index.html": "23928e080d51cb8dfd673a38e3f41e2ff253f6c7bed48631462d1ed04b509446",
+    "sitemap.xml": "d5e78a25e26c4e373911dfa99add338884ffaaa0cf5732d2ff7e8c287f4c1bd6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fac9d82a2fc9439a63bc8b1699c64a5b06f2d58eaffac56e47ea1416efd488b3",
+    "robots.txt": "94ee4b97e4b32dd4af0506c9cc8cc6bd3ae2afbb7e63abb707ed0d621a0c6c9d",
+    "ad945d62bf028403d61a8defecccb393.txt": "c4df5dbd9190afc642e4bedd0c0dbb289de27366f7dc9f99f1b677b489125516"
+  },
+  "revision": "b99d62f931ee3873454262ac12463a45c788b0b949ee79c35c83f722295150cd"
+}
